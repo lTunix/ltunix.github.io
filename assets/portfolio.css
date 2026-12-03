@@ -1,0 +1,1408 @@
+*, ::before, ::after {
+  --tw-border-spacing-x: 0;
+  --tw-border-spacing-y: 0;
+  --tw-translate-x: 0;
+  --tw-translate-y: 0;
+  --tw-rotate: 0;
+  --tw-skew-x: 0;
+  --tw-skew-y: 0;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --tw-pan-x:  ;
+  --tw-pan-y:  ;
+  --tw-pinch-zoom:  ;
+  --tw-scroll-snap-strictness: proximity;
+  --tw-gradient-from-position:  ;
+  --tw-gradient-via-position:  ;
+  --tw-gradient-to-position:  ;
+  --tw-ordinal:  ;
+  --tw-slashed-zero:  ;
+  --tw-numeric-figure:  ;
+  --tw-numeric-spacing:  ;
+  --tw-numeric-fraction:  ;
+  --tw-ring-inset:  ;
+  --tw-ring-offset-width: 0px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: rgb(59 130 246 / 0.5);
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-shadow: 0 0 #0000;
+  --tw-shadow-colored: 0 0 #0000;
+  --tw-blur:  ;
+  --tw-brightness:  ;
+  --tw-contrast:  ;
+  --tw-grayscale:  ;
+  --tw-hue-rotate:  ;
+  --tw-invert:  ;
+  --tw-saturate:  ;
+  --tw-sepia:  ;
+  --tw-drop-shadow:  ;
+  --tw-backdrop-blur:  ;
+  --tw-backdrop-brightness:  ;
+  --tw-backdrop-contrast:  ;
+  --tw-backdrop-grayscale:  ;
+  --tw-backdrop-hue-rotate:  ;
+  --tw-backdrop-invert:  ;
+  --tw-backdrop-opacity:  ;
+  --tw-backdrop-saturate:  ;
+  --tw-backdrop-sepia:  ;
+  --tw-contain-size:  ;
+  --tw-contain-layout:  ;
+  --tw-contain-paint:  ;
+  --tw-contain-style:  ;
+}
+
+::backdrop {
+  --tw-border-spacing-x: 0;
+  --tw-border-spacing-y: 0;
+  --tw-translate-x: 0;
+  --tw-translate-y: 0;
+  --tw-rotate: 0;
+  --tw-skew-x: 0;
+  --tw-skew-y: 0;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --tw-pan-x:  ;
+  --tw-pan-y:  ;
+  --tw-pinch-zoom:  ;
+  --tw-scroll-snap-strictness: proximity;
+  --tw-gradient-from-position:  ;
+  --tw-gradient-via-position:  ;
+  --tw-gradient-to-position:  ;
+  --tw-ordinal:  ;
+  --tw-slashed-zero:  ;
+  --tw-numeric-figure:  ;
+  --tw-numeric-spacing:  ;
+  --tw-numeric-fraction:  ;
+  --tw-ring-inset:  ;
+  --tw-ring-offset-width: 0px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: rgb(59 130 246 / 0.5);
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-shadow: 0 0 #0000;
+  --tw-shadow-colored: 0 0 #0000;
+  --tw-blur:  ;
+  --tw-brightness:  ;
+  --tw-contrast:  ;
+  --tw-grayscale:  ;
+  --tw-hue-rotate:  ;
+  --tw-invert:  ;
+  --tw-saturate:  ;
+  --tw-sepia:  ;
+  --tw-drop-shadow:  ;
+  --tw-backdrop-blur:  ;
+  --tw-backdrop-brightness:  ;
+  --tw-backdrop-contrast:  ;
+  --tw-backdrop-grayscale:  ;
+  --tw-backdrop-hue-rotate:  ;
+  --tw-backdrop-invert:  ;
+  --tw-backdrop-opacity:  ;
+  --tw-backdrop-saturate:  ;
+  --tw-backdrop-sepia:  ;
+  --tw-contain-size:  ;
+  --tw-contain-layout:  ;
+  --tw-contain-paint:  ;
+  --tw-contain-style:  ;
+}
+
+/*
+! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com
+*/
+
+/*
+1. Prevent padding and border from affecting element width. (https://github.com/mozdevs/cssremedy/issues/4)
+2. Allow adding a border to an element by just adding a border-width. (https://github.com/tailwindcss/tailwindcss/pull/116)
+*/
+
+*,
+::before,
+::after {
+  box-sizing: border-box;
+  /* 1 */
+  border-width: 0;
+  /* 2 */
+  border-style: solid;
+  /* 2 */
+  border-color: #e5e7eb;
+  /* 2 */
+}
+
+::before,
+::after {
+  --tw-content: '';
+}
+
+/*
+1. Use a consistent sensible line-height in all browsers.
+2. Prevent adjustments of font size after orientation changes in iOS.
+3. Use a more readable tab size.
+4. Use the user's configured `sans` font-family by default.
+5. Use the user's configured `sans` font-feature-settings by default.
+6. Use the user's configured `sans` font-variation-settings by default.
+7. Disable tap highlights on iOS
+*/
+
+html,
+:host {
+  line-height: 1.5;
+  /* 1 */
+  -webkit-text-size-adjust: 100%;
+  /* 2 */
+  -moz-tab-size: 4;
+  /* 3 */
+  -o-tab-size: 4;
+     tab-size: 4;
+  /* 3 */
+  font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  /* 4 */
+  font-feature-settings: normal;
+  /* 5 */
+  font-variation-settings: normal;
+  /* 6 */
+  -webkit-tap-highlight-color: transparent;
+  /* 7 */
+}
+
+/*
+1. Remove the margin in all browsers.
+2. Inherit line-height from `html` so users can set them as a class directly on the `html` element.
+*/
+
+body {
+  margin: 0;
+  /* 1 */
+  line-height: inherit;
+  /* 2 */
+}
+
+/*
+1. Add the correct height in Firefox.
+2. Correct the inheritance of border color in Firefox. (https://bugzilla.mozilla.org/show_bug.cgi?id=190655)
+3. Ensure horizontal rules are visible by default.
+*/
+
+hr {
+  height: 0;
+  /* 1 */
+  color: inherit;
+  /* 2 */
+  border-top-width: 1px;
+  /* 3 */
+}
+
+/*
+Add the correct text decoration in Chrome, Edge, and Safari.
+*/
+
+abbr:where([title]) {
+  -webkit-text-decoration: underline dotted;
+          text-decoration: underline dotted;
+}
+
+/*
+Remove the default font size and weight for headings.
+*/
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+/*
+Reset links to optimize for opt-in styling instead of opt-out.
+*/
+
+a {
+  color: inherit;
+  text-decoration: inherit;
+}
+
+/*
+Add the correct font weight in Edge and Safari.
+*/
+
+b,
+strong {
+  font-weight: bolder;
+}
+
+/*
+1. Use the user's configured `mono` font-family by default.
+2. Use the user's configured `mono` font-feature-settings by default.
+3. Use the user's configured `mono` font-variation-settings by default.
+4. Correct the odd `em` font sizing in all browsers.
+*/
+
+code,
+kbd,
+samp,
+pre {
+  font-family: "Lato", monospace;
+  /* 1 */
+  font-feature-settings: normal;
+  /* 2 */
+  font-variation-settings: normal;
+  /* 3 */
+  font-size: 1em;
+  /* 4 */
+}
+
+/*
+Add the correct font size in all browsers.
+*/
+
+small {
+  font-size: 80%;
+}
+
+/*
+Prevent `sub` and `sup` elements from affecting the line height in all browsers.
+*/
+
+sub,
+sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+
+sub {
+  bottom: -0.25em;
+}
+
+sup {
+  top: -0.5em;
+}
+
+/*
+1. Remove text indentation from table contents in Chrome and Safari. (https://bugs.chromium.org/p/chromium/issues/detail?id=999088, https://bugs.webkit.org/show_bug.cgi?id=201297)
+2. Correct table border color inheritance in all Chrome and Safari. (https://bugs.chromium.org/p/chromium/issues/detail?id=935729, https://bugs.webkit.org/show_bug.cgi?id=195016)
+3. Remove gaps between table borders by default.
+*/
+
+table {
+  text-indent: 0;
+  /* 1 */
+  border-color: inherit;
+  /* 2 */
+  border-collapse: collapse;
+  /* 3 */
+}
+
+/*
+1. Change the font styles in all browsers.
+2. Remove the margin in Firefox and Safari.
+3. Remove default padding in all browsers.
+*/
+
+button,
+input,
+optgroup,
+select,
+textarea {
+  font-family: inherit;
+  /* 1 */
+  font-feature-settings: inherit;
+  /* 1 */
+  font-variation-settings: inherit;
+  /* 1 */
+  font-size: 100%;
+  /* 1 */
+  font-weight: inherit;
+  /* 1 */
+  line-height: inherit;
+  /* 1 */
+  letter-spacing: inherit;
+  /* 1 */
+  color: inherit;
+  /* 1 */
+  margin: 0;
+  /* 2 */
+  padding: 0;
+  /* 3 */
+}
+
+/*
+Remove the inheritance of text transform in Edge and Firefox.
+*/
+
+button,
+select {
+  text-transform: none;
+}
+
+/*
+1. Correct the inability to style clickable types in iOS and Safari.
+2. Remove default button styles.
+*/
+
+button,
+input:where([type='button']),
+input:where([type='reset']),
+input:where([type='submit']) {
+  -webkit-appearance: button;
+  /* 1 */
+  background-color: transparent;
+  /* 2 */
+  background-image: none;
+  /* 2 */
+}
+
+/*
+Use the modern Firefox focus style for all focusable elements.
+*/
+
+:-moz-focusring {
+  outline: auto;
+}
+
+/*
+Remove the additional `:invalid` styles in Firefox. (https://github.com/mozilla/gecko-dev/blob/2f9eacd9d3d995c937b4251a5557d95d494c9be1/layout/style/res/forms.css#L728-L737)
+*/
+
+:-moz-ui-invalid {
+  box-shadow: none;
+}
+
+/*
+Add the correct vertical alignment in Chrome and Firefox.
+*/
+
+progress {
+  vertical-align: baseline;
+}
+
+/*
+Correct the cursor style of increment and decrement buttons in Safari.
+*/
+
+::-webkit-inner-spin-button,
+::-webkit-outer-spin-button {
+  height: auto;
+}
+
+/*
+1. Correct the odd appearance in Chrome and Safari.
+2. Correct the outline style in Safari.
+*/
+
+[type='search'] {
+  -webkit-appearance: textfield;
+  /* 1 */
+  outline-offset: -2px;
+  /* 2 */
+}
+
+/*
+Remove the inner padding in Chrome and Safari on macOS.
+*/
+
+::-webkit-search-decoration {
+  -webkit-appearance: none;
+}
+
+/*
+1. Correct the inability to style clickable types in iOS and Safari.
+2. Change font properties to `inherit` in Safari.
+*/
+
+::-webkit-file-upload-button {
+  -webkit-appearance: button;
+  /* 1 */
+  font: inherit;
+  /* 2 */
+}
+
+/*
+Add the correct display in Chrome and Safari.
+*/
+
+summary {
+  display: list-item;
+}
+
+/*
+Removes the default spacing and border for appropriate elements.
+*/
+
+blockquote,
+dl,
+dd,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+hr,
+figure,
+p,
+pre {
+  margin: 0;
+}
+
+fieldset {
+  margin: 0;
+  padding: 0;
+}
+
+legend {
+  padding: 0;
+}
+
+ol,
+ul,
+menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/*
+Reset default styling for dialogs.
+*/
+
+dialog {
+  padding: 0;
+}
+
+/*
+Prevent resizing textareas horizontally by default.
+*/
+
+textarea {
+  resize: vertical;
+}
+
+/*
+1. Reset the default placeholder opacity in Firefox. (https://github.com/tailwindlabs/tailwindcss/issues/3300)
+2. Set the default placeholder color to the user's configured gray 400 color.
+*/
+
+input::-moz-placeholder, textarea::-moz-placeholder {
+  opacity: 1;
+  /* 1 */
+  color: #9ca3af;
+  /* 2 */
+}
+
+input::placeholder,
+textarea::placeholder {
+  opacity: 1;
+  /* 1 */
+  color: #9ca3af;
+  /* 2 */
+}
+
+/*
+Set the default cursor for buttons.
+*/
+
+button,
+[role="button"] {
+  cursor: pointer;
+}
+
+/*
+Make sure disabled buttons don't get the pointer cursor.
+*/
+
+:disabled {
+  cursor: default;
+}
+
+/*
+1. Make replaced elements `display: block` by default. (https://github.com/mozdevs/cssremedy/issues/14)
+2. Add `vertical-align: middle` to align replaced elements more sensibly by default. (https://github.com/jensimmons/cssremedy/issues/14#issuecomment-634934210)
+   This can trigger a poorly considered lint error in some tools but is included by design.
+*/
+
+img,
+svg,
+video,
+canvas,
+audio,
+iframe,
+embed,
+object {
+  display: block;
+  /* 1 */
+  vertical-align: middle;
+  /* 2 */
+}
+
+/*
+Constrain images and videos to the parent width and preserve their intrinsic aspect ratio. (https://github.com/mozdevs/cssremedy/issues/14)
+*/
+
+img,
+video {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Make elements with the HTML hidden attribute stay hidden by default */
+
+[hidden]:where(:not([hidden="until-found"])) {
+  display: none;
+}
+
+.pointer-events-none {
+  pointer-events: none;
+}
+
+.absolute {
+  position: absolute;
+}
+
+.relative {
+  position: relative;
+}
+
+.inset-0 {
+  inset: 0px;
+}
+
+.-left-16 {
+  left: -4rem;
+}
+
+.-left-20 {
+  left: -5rem;
+}
+
+.-right-24 {
+  right: -6rem;
+}
+
+.-top-24 {
+  top: -6rem;
+}
+
+.bottom-12 {
+  bottom: 3rem;
+}
+
+.top-1\/3 {
+  top: 33.333333%;
+}
+
+.z-0 {
+  z-index: 0;
+}
+
+.z-10 {
+  z-index: 10;
+}
+
+.col-span-3 {
+  grid-column: span 3 / span 3;
+}
+
+.col-span-6 {
+  grid-column: span 6 / span 6;
+}
+
+.mx-auto {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.block {
+  display: block;
+}
+
+.flex {
+  display: flex;
+}
+
+.inline-flex {
+  display: inline-flex;
+}
+
+.grid {
+  display: grid;
+}
+
+.hidden {
+  display: none;
+}
+
+.h-10 {
+  height: 2.5rem;
+}
+
+.h-20 {
+  height: 5rem;
+}
+
+.h-72 {
+  height: 18rem;
+}
+
+.h-80 {
+  height: 20rem;
+}
+
+.h-full {
+  height: 100%;
+}
+
+.min-h-screen {
+  min-height: 100vh;
+}
+
+.w-10 {
+  width: 2.5rem;
+}
+
+.w-20 {
+  width: 5rem;
+}
+
+.w-72 {
+  width: 18rem;
+}
+
+.w-80 {
+  width: 20rem;
+}
+
+.w-full {
+  width: 100%;
+}
+
+.min-w-0 {
+  min-width: 0px;
+}
+
+.flex-1 {
+  flex: 1 1 0%;
+}
+
+.shrink-0 {
+  flex-shrink: 0;
+}
+
+.grid-cols-12 {
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+}
+
+.grid-cols-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.grid-cols-4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.flex-col {
+  flex-direction: column;
+}
+
+.flex-wrap {
+  flex-wrap: wrap;
+}
+
+.items-start {
+  align-items: flex-start;
+}
+
+.items-center {
+  align-items: center;
+}
+
+.items-baseline {
+  align-items: baseline;
+}
+
+.items-stretch {
+  align-items: stretch;
+}
+
+.justify-end {
+  justify-content: flex-end;
+}
+
+.justify-center {
+  justify-content: center;
+}
+
+.justify-between {
+  justify-content: space-between;
+}
+
+.gap-gutter-lg {
+  gap: 16px;
+}
+
+.gap-gutter-md {
+  gap: 12px;
+}
+
+.gap-gutter-sm {
+  gap: 8px;
+}
+
+.gap-gutter-xs {
+  gap: 4px;
+}
+
+.divide-y > :not([hidden]) ~ :not([hidden]) {
+  --tw-divide-y-reverse: 0;
+  border-top-width: calc(1px * calc(1 - var(--tw-divide-y-reverse)));
+  border-bottom-width: calc(1px * var(--tw-divide-y-reverse));
+}
+
+.divide-dark-outline-variant > :not([hidden]) ~ :not([hidden]) {
+  --tw-divide-opacity: 1;
+  border-color: rgb(38 42 48 / var(--tw-divide-opacity, 1));
+}
+
+.overflow-hidden {
+  overflow: hidden;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.text-pretty {
+  text-wrap: pretty;
+}
+
+.rounded {
+  border-radius: 8px;
+}
+
+.rounded-full {
+  border-radius: 9999px;
+}
+
+.rounded-lg {
+  border-radius: 16px;
+}
+
+.rounded-md {
+  border-radius: 12px;
+}
+
+.border {
+  border-width: 1px;
+}
+
+.border-b {
+  border-bottom-width: 1px;
+}
+
+.border-t {
+  border-top-width: 1px;
+}
+
+.border-dark-outline-variant {
+  --tw-border-opacity: 1;
+  border-color: rgb(38 42 48 / var(--tw-border-opacity, 1));
+}
+
+.bg-dark-primary {
+  --tw-bg-opacity: 1;
+  background-color: rgb(52 211 153 / var(--tw-bg-opacity, 1));
+}
+
+.bg-dark-primary\/20 {
+  background-color: rgb(52 211 153 / 0.2);
+}
+
+.bg-dark-secondary\/15 {
+  background-color: rgb(251 146 60 / 0.15);
+}
+
+.bg-dark-surface {
+  --tw-bg-opacity: 1;
+  background-color: rgb(9 10 11 / var(--tw-bg-opacity, 1));
+}
+
+.bg-dark-surface-container {
+  --tw-bg-opacity: 1;
+  background-color: rgb(22 25 29 / var(--tw-bg-opacity, 1));
+}
+
+.bg-dark-surface-container-low {
+  --tw-bg-opacity: 1;
+  background-color: rgb(17 19 21 / var(--tw-bg-opacity, 1));
+}
+
+.bg-dark-surface-container-lowest\/80 {
+  background-color: rgb(5 5 6 / 0.8);
+}
+
+.bg-dark-surface-variant {
+  --tw-bg-opacity: 1;
+  background-color: rgb(19 42 35 / var(--tw-bg-opacity, 1));
+}
+
+.bg-dark-tertiary\/15 {
+  background-color: rgb(244 114 182 / 0.15);
+}
+
+.object-cover {
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+
+.p-gutter-lg {
+  padding: 16px;
+}
+
+.p-gutter-md {
+  padding: 12px;
+}
+
+.p-gutter-xs {
+  padding: 4px;
+}
+
+.px-gutter-md {
+  padding-left: 12px;
+  padding-right: 12px;
+}
+
+.px-gutter-sm {
+  padding-left: 8px;
+  padding-right: 8px;
+}
+
+.px-page-margin {
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+.py-gutter-sm {
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+
+.py-gutter-xs {
+  padding-top: 4px;
+  padding-bottom: 4px;
+}
+
+.pb-24 {
+  padding-bottom: 6rem;
+}
+
+.pb-gutter-lg {
+  padding-bottom: 16px;
+}
+
+.pb-gutter-md {
+  padding-bottom: 12px;
+}
+
+.pt-gutter-lg {
+  padding-top: 16px;
+}
+
+.pt-gutter-sm {
+  padding-top: 8px;
+}
+
+.pt-gutter-xs {
+  padding-top: 4px;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.font-body {
+  font-family: "Lato", sans-serif;
+}
+
+.font-display {
+  font-family: "Lato", sans-serif;
+}
+
+.font-headline {
+  font-family: "Lato", sans-serif;
+}
+
+.font-label {
+  font-family: "Lato", sans-serif;
+}
+
+.font-mono {
+  font-family: "Lato", monospace;
+}
+
+.font-title {
+  font-family: "Lato", sans-serif;
+}
+
+.text-body-md {
+  font-size: 14px;
+  line-height: 21px;
+  letter-spacing: 0px;
+  font-weight: 400;
+}
+
+.text-body-sm {
+  font-size: 13px;
+  line-height: 19px;
+  letter-spacing: 0px;
+  font-weight: 400;
+}
+
+.text-display-lg-mobile {
+  font-size: 28px;
+  line-height: 34px;
+  letter-spacing: -0.25px;
+  font-weight: 900;
+}
+
+.text-headline-lg {
+  font-size: 24px;
+  line-height: 30px;
+  letter-spacing: -0.25px;
+  font-weight: 700;
+}
+
+.text-headline-md {
+  font-size: 20px;
+  line-height: 26px;
+  letter-spacing: 0px;
+  font-weight: 700;
+}
+
+.text-label-lg {
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 0.1px;
+  font-weight: 700;
+}
+
+.text-mono-sm {
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 0.4px;
+  font-weight: 700;
+}
+
+.text-title-md {
+  font-size: 16px;
+  line-height: 22px;
+  letter-spacing: 0px;
+  font-weight: 700;
+}
+
+.uppercase {
+  text-transform: uppercase;
+}
+
+.tabular-nums {
+  --tw-numeric-spacing: tabular-nums;
+  font-variant-numeric: var(--tw-ordinal) var(--tw-slashed-zero) var(--tw-numeric-figure) var(--tw-numeric-spacing) var(--tw-numeric-fraction);
+}
+
+.tracking-wider {
+  letter-spacing: 0.05em;
+}
+
+.text-dark-on-primary {
+  --tw-text-opacity: 1;
+  color: rgb(2 44 34 / var(--tw-text-opacity, 1));
+}
+
+.text-dark-on-surface {
+  --tw-text-opacity: 1;
+  color: rgb(244 245 246 / var(--tw-text-opacity, 1));
+}
+
+.text-dark-on-surface-variant {
+  --tw-text-opacity: 1;
+  color: rgb(161 168 179 / var(--tw-text-opacity, 1));
+}
+
+.text-dark-primary {
+  --tw-text-opacity: 1;
+  color: rgb(52 211 153 / var(--tw-text-opacity, 1));
+}
+
+.text-dark-secondary {
+  --tw-text-opacity: 1;
+  color: rgb(251 146 60 / var(--tw-text-opacity, 1));
+}
+
+.antialiased {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.blur-3xl {
+  --tw-blur: blur(64px);
+  filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow);
+}
+
+.filter {
+  filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow);
+}
+
+.transition-colors {
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+
+.duration-state-change {
+  transition-duration: 100ms;
+}
+
+.ease-state-change {
+  transition-timing-function: ease-out;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+button:focus-visible, a:focus-visible, [role="tabpanel"]:focus-visible {
+  outline: 2px solid #34d399;
+  outline-offset: 2px;
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1;
+  flex-shrink: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  vertical-align: middle;
+}
+
+.portfolio-shell {
+  max-width: 28rem;
+}
+
+.portfolio-nav {
+  position: fixed;
+  z-index: 30;
+  left: 50%;
+  bottom: max(0.75rem, env(safe-area-inset-bottom));
+  width: calc(100% - 2rem);
+  max-width: 28rem;
+  transform: translateX(-50%);
+}
+
+.nav-tab-btn {
+  min-height: 2.75rem;
+}
+
+.nav-tab-btn[aria-selected="true"] {
+  background: #132a23;
+  color: #34d399;
+}
+
+.project-filter-btn {
+  min-height: 2.5rem;
+  background: #111315;
+  border: 1px solid #262a30;
+  color: #a1a8b3;
+}
+
+.project-filter-btn:hover {
+  border-color: #34d399;
+}
+
+.project-filter-btn[aria-pressed="true"] {
+  background: #34d399;
+  color: #022c22;
+}
+
+.project-group-title {
+  margin-top: 0.5rem;
+}
+
+#copy-feedback:empty {
+  display: none;
+}
+
+#mobile-contact:empty, #desktop-contact:empty {
+  display: none;
+}
+
+@media (max-width: 374px) {
+  .portfolio-header .col-span-6 {
+    padding: 0.5rem;
+  }
+
+  .portfolio-header .col-span-6 .items-baseline {
+    flex-wrap: wrap;
+  }
+
+  .portfolio-portrait {
+    width: 4rem;
+    height: 4rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .portfolio-shell {
+    display: grid;
+    max-width: 72rem;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+    align-items: start;
+    gap: 1.5rem;
+    padding: 1.5rem;
+  }
+
+  .portfolio-glow {
+    position: fixed;
+  }
+
+  .portfolio-glow > div {
+    width: 24rem;
+    height: 24rem;
+  }
+
+  .portfolio-rail {
+    position: sticky;
+    top: 1.5rem;
+    z-index: 10;
+    padding: 1.5rem;
+    background: rgb(5 5 6 / 85%);
+    border: 1px solid #262a30;
+    border-radius: 0.75rem;
+  }
+
+  .portfolio-header, .portfolio-main {
+    padding: 0;
+    border: 0;
+    background: transparent;
+  }
+
+  .portfolio-header {
+    gap: 1rem;
+  }
+
+  .portfolio-identity {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .portfolio-portrait {
+    width: 6rem;
+    height: 6rem;
+  }
+
+  #desktop-contact {
+    margin-top: 1rem;
+    padding-top: 0.5rem;
+    border-top: 1px solid #262a30;
+  }
+
+  #desktop-contact footer {
+    padding: 0.5rem 0 0;
+    text-align: left;
+  }
+
+  .portfolio-nav {
+    position: static;
+    width: auto;
+    max-width: none;
+    transform: none;
+    background: #111315;
+  }
+
+  .nav-tab-btn {
+    flex-direction: row;
+    gap: 0.5rem;
+  }
+
+  .nav-tab-btn span:last-child {
+    font-size: 0.875rem;
+  }
+
+  #panel-perfil > article:first-child {
+    padding: 1.5rem;
+  }
+
+  #panel-perfil > .grid article {
+    padding: 1rem;
+  }
+
+  [role="tabpanel"] > div:first-child > h2, #panel-perfil article header h2 {
+    font-size: 1.5rem;
+    line-height: 1.875rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.logo-carousel {
+  min-width: 0;
+}
+
+.logo-carousel-viewport {
+  overflow-x: auto;
+}
+
+.logo-carousel-track,
+.logo-carousel-list {
+  display: flex;
+  width: -moz-max-content;
+  width: max-content;
+}
+
+.logo-carousel-list {
+  gap: 0.625rem;
+  padding-inline-end: 0.625rem;
+}
+
+.logo-carousel-list[aria-hidden="true"] {
+  display: none;
+}
+
+.logo-carousel-item {
+  display: grid;
+  place-items: center;
+  width: 7.5rem;
+  height: 4rem;
+  padding: 0.5rem;
+}
+
+.logo-carousel-item img {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  -o-object-fit: contain;
+     object-fit: contain;
+}
+
+.logo-carousel-toggle {
+  min-height: 2rem;
+  padding-inline: 0.5rem;
+  font-size: 0.875rem;
+}
+
+.logo-carousel.is-playing .logo-carousel-viewport {
+  overflow: hidden;
+}
+
+.logo-carousel.is-playing .logo-carousel-list[aria-hidden="true"] {
+  display: flex;
+}
+
+.logo-carousel.is-playing .logo-carousel-track {
+  animation: project-logos-scroll 95s linear infinite;
+}
+
+.logo-carousel.is-playing .logo-carousel-viewport:is(:hover, :focus-visible) .logo-carousel-track {
+  animation-play-state: paused;
+}
+
+@keyframes project-logos-scroll {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .logo-carousel.is-playing .logo-carousel-track {
+    animation: none;
+  }
+}
+
+.selection\:bg-dark-surface-variant *::-moz-selection {
+  --tw-bg-opacity: 1;
+  background-color: rgb(19 42 35 / var(--tw-bg-opacity, 1));
+}
+
+.selection\:bg-dark-surface-variant *::selection {
+  --tw-bg-opacity: 1;
+  background-color: rgb(19 42 35 / var(--tw-bg-opacity, 1));
+}
+
+.selection\:text-dark-primary *::-moz-selection {
+  --tw-text-opacity: 1;
+  color: rgb(52 211 153 / var(--tw-text-opacity, 1));
+}
+
+.selection\:text-dark-primary *::selection {
+  --tw-text-opacity: 1;
+  color: rgb(52 211 153 / var(--tw-text-opacity, 1));
+}
+
+.selection\:bg-dark-surface-variant::-moz-selection {
+  --tw-bg-opacity: 1;
+  background-color: rgb(19 42 35 / var(--tw-bg-opacity, 1));
+}
+
+.selection\:bg-dark-surface-variant::selection {
+  --tw-bg-opacity: 1;
+  background-color: rgb(19 42 35 / var(--tw-bg-opacity, 1));
+}
+
+.selection\:text-dark-primary::-moz-selection {
+  --tw-text-opacity: 1;
+  color: rgb(52 211 153 / var(--tw-text-opacity, 1));
+}
+
+.selection\:text-dark-primary::selection {
+  --tw-text-opacity: 1;
+  color: rgb(52 211 153 / var(--tw-text-opacity, 1));
+}
+
+.hover\:bg-dark-primary-container:hover {
+  --tw-bg-opacity: 1;
+  background-color: rgb(5 150 105 / var(--tw-bg-opacity, 1));
+}
+
+.hover\:bg-dark-surface-container:hover {
+  --tw-bg-opacity: 1;
+  background-color: rgb(22 25 29 / var(--tw-bg-opacity, 1));
+}
+
+.hover\:bg-dark-surface-container-high:hover {
+  --tw-bg-opacity: 1;
+  background-color: rgb(30 34 40 / var(--tw-bg-opacity, 1));
+}
+
+.hover\:text-dark-on-primary-container:hover {
+  --tw-text-opacity: 1;
+  color: rgb(27 28 28 / var(--tw-text-opacity, 1));
+}
+
+.hover\:text-dark-on-surface:hover {
+  --tw-text-opacity: 1;
+  color: rgb(244 245 246 / var(--tw-text-opacity, 1));
+}
+
+.hover\:underline:hover {
+  text-decoration-line: underline;
+}
+
+@media (min-width: 1024px) {
+  .lg\:grid {
+    display: grid;
+  }
+
+  .lg\:text-display-lg {
+    font-size: 36px;
+    line-height: 42px;
+    letter-spacing: -0.5px;
+    font-weight: 900;
+  }
+}

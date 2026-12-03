@@ -1,191 +1,925 @@
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="facebook-domain-verification" content="1e504pdntcf0zm1me5p8w2e9aueam0" />
-    <link
-      rel="apple-touch-icon"
-      sizes="57x57"
-      href="assets/img/favicon/apple-icon-57x57.png"
-    />
-    <link
-      rel="apple-touch-icon"
-      sizes="60x60"
-      href="assets/img/favicon/apple-icon-60x60.png"
-    />
-    <link
-      rel="apple-touch-icon"
-      sizes="72x72"
-      href="assets/img/favicon/apple-icon-72x72.png"
-    />
-    <link
-      rel="apple-touch-icon"
-      sizes="76x76"
-      href="assets/img/favicon/apple-icon-76x76.png"
-    />
-    <link
-      rel="apple-touch-icon"
-      sizes="114x114"
-      href="assets/img/favicon/apple-icon-114x114.png"
-    />
-    <link
-      rel="apple-touch-icon"
-      sizes="120x120"
-      href="assets/img/favicon/apple-icon-120x120.png"
-    />
-    <link
-      rel="apple-touch-icon"
-      sizes="144x144"
-      href="assets/img/favicon/apple-icon-144x144.png"
-    />
-    <link
-      rel="apple-touch-icon"
-      sizes="152x152"
-      href="assets/img/favicon/apple-icon-152x152.png"
-    />
-    <link
-      rel="apple-touch-icon"
-      sizes="180x180"
-      href="assets/img/favicon/apple-icon-180x180.png"
-    />
-    <link
-      rel="icon"
-      type="image/png"
-      sizes="192x192"
-      href="assets/img/favicon/android-icon-192x192.png"
-    />
-    <link
-      rel="icon"
-      type="image/png"
-      sizes="32x32"
-      href="assets/img/favicon/favicon-32x32.png"
-    />
-    <link
-      rel="icon"
-      type="image/png"
-      sizes="96x96"
-      href="assets/img/favicon/favicon-96x96.png"
-    />
-    <link
-      rel="icon"
-      type="image/png"
-      sizes="16x16"
-      href="assets/img/favicon/favicon-16x16.png"
-    />
-    <link rel="manifest" href="assets/img/favicon/manifest.json" />
-    <meta name="msapplication-TileColor" content="#ffffff" />
-    <meta name="msapplication-TileImage" content="/ms-icon-144x144.png" />
-    <meta name="description" content="" />
-    <meta name="author" content="" />
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/css/bootstrap.min.css"
-      integrity="sha384-gH2yIJqKdNHPEq0n4Mqa/HGKIhSkIHeL5AyhkYV8i59U5AR6csBvApHHNl/vI1Bx"
-      crossorigin="anonymous"
-    />
-    <script
-      src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/js/bootstrap.min.js"
-      integrity="sha384-ODmDIVzN+pFdexxHEHFBQH3/9/vQ9uori45z4JjnFsRydbmQbmL5t1tQ0culUzyK"
-      crossorigin="anonymous"
-    ></script>
-    <script
-      src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/js/bootstrap.bundle.min.js"
-      integrity="sha384-A3rJD856KowSb7dwlZdYEkO39Gagi7vIsF0jrRAoQmDKKtQBHUuLZ9AsSv4jD4Xa"
-      crossorigin="anonymous"
-    ></script>
-    <script
-      src="https://code.jquery.com/jquery-3.6.0.js"
-      integrity="sha256-H+K7U5CnXl1h5ywQfKtSj8PCmoN9aaq30gDh27Xc0jk="
-      crossorigin="anonymous"
-    ></script>
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.2/css/all.min.css"
-      integrity="sha512-1sCRPdkRXhBV2PBLUdRb4tMg1w2YPf37qatUFeS7zlBy7jJI8Lf4VHwWfZZfpXtYSLy85pkm9GaYVYMfw5BC1A=="
-      crossorigin="anonymous"
-      referrerpolicy="no-referrer"
-    />
-    <link rel="stylesheet" href="style.css" />
-    <title>CV - Marcos Fernandez</title>
-  </head>
-  <body class="parallax" onload="redireccion()">
-    <div class="container-fluid blur">
-      <div class="row">
-        <div class="col-6 col-xs-12 p-0">
-          <div class="Resumen">Marcos Fernández | Informático</div>
-          <div class="fotoCentral">
-            <img src="images/Perfil.jpg" alt="" srcset="" />
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portafolio de Marcos Fernández, desarrollador Full Stack especializado en e-commerce, APIs y aplicaciones.">
+  <meta name="facebook-domain-verification" content="1e504pdntcf0zm1me5p8w2e9aueam0">
+  <meta name="theme-color" content="#090a0b">
+  <link rel="icon" href="assets/img/favicon/favicon.ico">
+  <link rel="canonical" href="https://ltunix.github.io/">
+  <title>Marcos Fernández — Desarrollador Full Stack</title>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link rel="stylesheet" href="assets/portfolio.css?v=carrusel-transparente">
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased selection:bg-dark-surface-variant selection:text-dark-primary">
+
+  <div class="portfolio-shell relative min-h-screen w-full mx-auto flex flex-col pb-24">
+
+    <!-- Diffused Neon Ambient Background -->
+    <div aria-hidden="true" class="portfolio-glow pointer-events-none absolute inset-0 overflow-hidden z-0">
+      <div class="absolute -top-24 -left-20 w-72 h-72 rounded-full bg-dark-primary/20 blur-3xl"></div>
+      <div class="absolute top-1/3 -right-24 w-80 h-80 rounded-full bg-dark-secondary/15 blur-3xl"></div>
+      <div class="absolute bottom-12 -left-16 w-72 h-72 rounded-full bg-dark-tertiary/15 blur-3xl"></div>
+    </div>
+
+    <!-- Top Black-First Bento Identity Header -->
+    <aside class="portfolio-rail">
+      <header class="portfolio-header relative z-10 px-page-margin pt-gutter-lg pb-gutter-lg flex flex-col gap-gutter-md border-b border-dark-outline-variant bg-dark-surface-container-lowest/80">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <span class="font-mono text-mono-sm text-dark-on-surface-variant tracking-wider">LTUNIX.GITHUB.IO</span>
+          <span class="font-mono text-mono-sm text-dark-on-surface-variant">CHILE · REMOTO</span>
+        </div>
+
+        <!-- Portrait + Name Block -->
+        <div class="portfolio-identity flex items-center gap-gutter-md">
+          <img src="assets/img/portfolio-profile.jpg" alt="Foto de perfil de Marcos Fernández" class="portfolio-portrait w-20 h-20 rounded-md object-cover border border-dark-outline-variant shrink-0">
+          <div class="flex flex-col gap-gutter-xs min-w-0">
+            <h1 class="font-display text-display-lg-mobile lg:text-display-lg text-dark-on-surface text-balance">Marcos Fernández</h1>
+            <p class="font-body text-body-sm text-dark-on-surface-variant">
+              Desarrollador Full Stack · Web, APIs &amp; Mobile
+            </p>
           </div>
         </div>
-        <div class="col-6 col-xs-12 p-0 vh-100 contenidoXS">
-          <div class="contenido" id="contenido">
-            <p class="presentacion">
-              Hola, mi nombre es <br />
-              Marcos Fernández.
-            </p>
-            <br />
-            <p class="descripcion" id="descripcion">
-            </p>
-            <br />
-            <div class="enlaces" id="enlaces">
-              <ul>
-                <li>
-                  <div class="TemplateButton">
-                    <a href="javascript:void(null);" onclick="experiencia()">Experiencia</a>
-                  </div>
+
+        <!-- Asymmetric Bento Metrics Grid -->
+        <div class="grid grid-cols-12 gap-gutter-sm">
+          <div class="col-span-6 bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-md flex flex-col justify-between gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-mono-sm text-dark-primary">FULL STACK</span>
+              <span class="material-symbols-outlined text-dark-primary text-title-md" aria-hidden="true">deployed_code</span>
+            </div>
+            <div class="flex items-baseline gap-gutter-xs">
+              <span class="font-headline text-headline-lg text-dark-on-surface tabular-nums">25</span>
+              <span class="font-mono text-mono-sm text-dark-on-surface-variant">Proyectos</span>
+            </div>
+          </div>
+
+          <div class="col-span-3 bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-md flex flex-col justify-between gap-gutter-xs">
+            <span class="font-mono text-mono-sm text-dark-secondary">CERTS</span>
+            <span class="font-headline text-headline-md text-dark-on-surface tabular-nums">12</span>
+          </div>
+
+          <div class="col-span-3 bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-md flex flex-col justify-between gap-gutter-xs">
+            <span class="font-mono text-mono-sm text-dark-on-surface-variant">ROLES</span>
+            <span class="font-headline text-headline-md text-dark-on-surface tabular-nums">5</span>
+          </div>
+        </div>
+
+        <!-- Primary Recruiter Action Bar -->
+        <div class="flex items-center gap-gutter-sm">
+          <a href="./assets/documents/CVMarcosFern%C3%A1ndez.pdf" target="_blank" rel="noopener noreferrer" class="flex-1 inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-dark-primary text-dark-on-primary hover:bg-dark-primary-container hover:text-dark-on-primary-container transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span>
+            <span class="font-label text-label-lg">Descargar CV</span>
+          </a>
+
+          <a href="./assets/documents/CVMarcosFern%C3%A1ndez.docx" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center px-gutter-md py-gutter-sm rounded bg-dark-surface-container text-dark-on-surface border border-dark-outline-variant hover:bg-dark-surface-container-high transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-lg">DOCX</span>
+          </a>
+
+          <button id="copy-link-btn" type="button" aria-label="Copiar enlace del portafolio" class="inline-flex items-center justify-center w-10 h-10 rounded bg-dark-surface-container text-dark-on-surface border border-dark-outline-variant hover:bg-dark-surface-container-high transition-colors duration-state-change ease-state-change shrink-0">
+            <span id="copy-link-icon" aria-hidden="true" class="material-symbols-outlined text-title-md">content_copy</span>
+          </button>
+        </div>
+
+        <p id="copy-feedback" role="status" class="font-mono text-mono-sm text-dark-primary"></p>
+      </header>
+
+      <div id="desktop-contact"></div>
+    </aside>
+
+    <!-- Main Interactive Hub Content -->
+    <main class="portfolio-main relative z-10 flex-1 px-page-margin pt-gutter-lg flex flex-col gap-gutter-lg">
+
+      <nav aria-label="Navegación principal del portafolio" class="portfolio-nav bg-dark-surface-container border border-dark-outline-variant rounded-lg p-gutter-xs">
+      <div role="tablist" class="grid grid-cols-4 gap-gutter-xs">
+        <button role="tab" id="tab-perfil" aria-selected="true" aria-controls="panel-perfil" tabindex="0" data-tab="perfil" class="nav-tab-btn flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs rounded text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">person</span>
+          <span class="font-mono text-mono-sm">Perfil</span>
+        </button>
+
+        <button role="tab" id="tab-experiencia" aria-selected="false" aria-controls="panel-experiencia" tabindex="-1" data-tab="experiencia" class="nav-tab-btn flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs rounded text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">work</span>
+          <span class="font-mono text-mono-sm">Carrera</span>
+        </button>
+
+        <button role="tab" id="tab-proyectos" aria-selected="false" aria-controls="panel-proyectos" tabindex="-1" data-tab="proyectos" class="nav-tab-btn flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs rounded text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">deployed_code</span>
+          <span class="font-mono text-mono-sm">Proyectos</span>
+        </button>
+
+        <button role="tab" id="tab-stack" aria-selected="false" aria-controls="panel-stack" tabindex="-1" data-tab="stack" class="nav-tab-btn flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs rounded text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">verified</span>
+          <span class="font-mono text-mono-sm">Stack</span>
+        </button>
+      </div>
+    </nav>
+
+      <!-- PANEL 1: PERFIL -->
+      <section id="panel-perfil" role="tabpanel" tabindex="0" aria-labelledby="tab-perfil" class="flex flex-col gap-gutter-md">
+        <!-- Editorial Bio Bento Card -->
+        <article class="bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <h2 class="font-headline text-headline-md text-dark-on-surface">Perfil técnico</h2>
+            <span class="font-mono text-mono-sm text-dark-primary">FULL STACK</span>
+          </header>
+          <p class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+            Desarrollador Full Stack con experiencia en plataformas de e-commerce B2C y B2B, sitios institucionales y aplicaciones. Desarrollo soluciones en VTEX IO y WordPress e integro APIs, sistemas ERP y servicios externos.
+          </p>
+        </article>
+
+        <!-- 2-Column Bento Core Focus -->
+        <div class="grid grid-cols-2 gap-gutter-sm items-stretch">
+          <article class="h-full bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-md flex flex-col justify-between gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <span class="material-symbols-outlined text-dark-primary" aria-hidden="true">terminal</span>
+              <span class="font-mono text-mono-sm text-dark-primary">WEB &amp; APIS</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-md text-dark-on-surface">Full Stack</h3>
+              <p class="font-body text-body-sm text-dark-on-surface-variant">
+                Vue.js, JavaScript, Node.js, GraphQL, PHP y Laravel.
+              </p>
+            </div>
+          </article>
+
+          <article class="h-full bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-md flex flex-col justify-between gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <span class="material-symbols-outlined text-dark-secondary" aria-hidden="true">layers</span>
+              <span class="font-mono text-mono-sm text-dark-secondary">COMERCIO &amp; CMS</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-md text-dark-on-surface">E-commerce y sitios web</h3>
+              <p class="font-body text-body-sm text-dark-on-surface-variant">
+                VTEX IO, WordPress y PrestaShop, con integraciones ERP para tiendas B2C y B2B.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <section class="logo-carousel bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md" aria-labelledby="project-logos-title">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <h2 id="project-logos-title" class="font-headline text-headline-md text-dark-on-surface">Sitios y proyectos</h2>
+            <button class="logo-carousel-toggle rounded text-dark-primary" type="button" hidden>Pausar</button>
+          </header>
+          <div class="logo-carousel-viewport" tabindex="0" role="region" aria-label="Logos de sitios y proyectos">
+            <div class="logo-carousel-track">
+              <ul class="logo-carousel-list">
+                <li class="logo-carousel-item">
+                  <img src="assets/img/project-logos/comprafast.webp" alt="CompraFast" decoding="async">
                 </li>
-                <li>
-                  <div class="TemplateButton">
-                    <a href="javascript:void(null);" onclick="educacion()">Educación</a>
-                  </div>
+                <li class="logo-carousel-item">
+                  <img src="assets/img/project-logos/duoc.webp" alt="Admisión Duoc UC" decoding="async">
                 </li>
-                <li>
-                  <div class="TemplateButton">
-                    <a href="javascript:void(null);" onclick="habilidades()">Habilidades</a>
-                  </div>
+                <li class="logo-carousel-item">
+                  <img src="assets/img/project-logos/bilder.webp" alt="Tienda Bilder" decoding="async">
                 </li>
-                <li>
-                  <div class="TemplateButton">
-                    <a href="javascript:void(null);" onclick="logros()">Logros</a>
-                  </div>
+                <li class="logo-carousel-item">
+                  <img src="assets/img/project-logos/torre.webp" alt="Torre B2B" decoding="async">
                 </li>
-                <li>
-                  <div class="TemplateButton">
-                    <a href="javascript:void(null);" onclick="proyectos()">Mini Proyectos</a>
-                  </div>
+                <li class="logo-carousel-item">
+                  <img src="assets/img/project-logos/jm.webp" alt="JM Internacional" decoding="async">
                 </li>
-                <li>
-                  <div class="TemplateButton linkAndroid">
-                    <a href="javascript:void(null);" onclick="proyectosAndroid()">Proyectos Android</a>
-                  </div>
+                <li class="logo-carousel-item">
+                  <img src="assets/img/project-logos/nps64.webp" alt="NPS64" decoding="async">
                 </li>
-                <li>
-                  <div class="TemplateButton linkVTEX">
-                    <a href="javascript:void(null);" onclick="portafolioVTEX()">Portafolio VTEX</a>
-                  </div>
+                <li class="logo-carousel-item">
+                  <img src="assets/img/project-logos/despensa.webp" alt="Despensa Contigo" decoding="async">
+                </li>
+                <li class="logo-carousel-item">
+                  <img src="assets/img/project-logos/club.webp" alt="Club de Beneficios — Unilever" decoding="async">
+                </li>
+                <li class="logo-carousel-item">
+                  <img src="assets/img/project-logos/herramienta.webp" alt="La Herramienta" decoding="async">
+                </li>
+                <li class="logo-carousel-item">
+                  <img src="assets/img/project-logos/icbfs.webp" alt="ICB Food Service" decoding="async">
+                </li>
+                <li class="logo-carousel-item">
+                  <img src="assets/img/project-logos/kunstmann.webp" alt="Kunstmann" decoding="async">
+                </li>
+                <li class="logo-carousel-item">
+                  <img src="assets/img/project-logos/igenix.webp" alt="Igenix" decoding="async">
+                </li>
+                <li class="logo-carousel-item">
+                  <img src="assets/img/project-logos/bbpro.webp" alt="Bbpro Store" decoding="async">
+                </li>
+                <li class="logo-carousel-item">
+                  <img src="assets/img/project-logos/virutex.webp" alt="Ilko Virutex" decoding="async">
+                </li>
+                <li class="logo-carousel-item">
+                  <img src="assets/img/project-logos/icb-casa.webp" alt="ICB a tu casa" decoding="async">
+                </li>
+                <li class="logo-carousel-item">
+                  <img src="assets/img/project-logos/icb-negocio.webp" alt="ICB a tu negocio" decoding="async">
+                </li>
+                <li class="logo-carousel-item">
+                  <img src="assets/img/project-logos/crossgen.webp" alt="Cross Gen House" decoding="async">
+                </li>
+                <li class="logo-carousel-item">
+                  <img src="assets/img/project-logos/mazoroto.webp" alt="Tienda Mazo Roto" decoding="async">
+                </li>
+                <li class="logo-carousel-item">
+                  <img src="assets/img/project-logos/pocketpal.webp" alt="PocketPal" decoding="async">
+                </li>
+                <li class="logo-carousel-item">
+                  <img src="chatIA/logo.png" alt="Chatbot IA" decoding="async">
+                </li>
+                <li class="logo-carousel-item">
+                  <img src="verificarRut/favicon_io/apple-touch-icon.png" alt="Dígito Verificador RUT" decoding="async">
+                </li>
+                <li class="logo-carousel-item">
+                  <img src="juegoVida/favicon/android-icon-192x192.png" alt="Juego de la Vida de Conway" decoding="async">
+                </li>
+                <li class="logo-carousel-item">
+                  <img src="mascotaVirtual/icon/android-icon-192x192.png" alt="Mascota Virtual" decoding="async">
+                </li>
+                <li class="logo-carousel-item">
+                  <img src="assets/img/project-logos/edad-planetas.webp" alt="Tu edad en otros planetas" decoding="async">
+                </li>
+                <li class="logo-carousel-item">
+                  <img src="UmbrellaCorp/images/logoUmbrella.png" alt="Umbrella Corp" decoding="async">
                 </li>
               </ul>
             </div>
-            <div class="contacto">
-              <a target="_blank" href="https://www.linkedin.com/in/ltunix/"><i class="fa-brands fa-linkedin"></i></a>
-              <a target="_blank" href="https://github.com/lTunix"><i class="fa-brands fa-github"></i></a>
-              <a target="_blank" href="https://wa.me/56938870750"><i class="fa-brands fa-whatsapp"></i></a>
-              <a target="_blank" href="/assets/documents/CVMarcosFernández.docx"><i class="fa-solid fa-file-word"></i></a>
-              <a target="_blank" href="/assets/documents/CVMarcosFernández.pdf"><i class="fa-solid fa-file-pdf"></i></a>
+          </div>
+        </section>
+
+        <!-- Highlights Row: Latest Experience + Core Stack -->
+        <div class="hidden lg:grid grid-cols-2 gap-gutter-md items-stretch">
+          <article class="h-full bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <span class="font-mono text-mono-sm text-dark-secondary">ÚLTIMO ROL</span>
+              <span class="font-mono text-mono-sm text-dark-on-surface-variant">MARTECH</span>
+            </header>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-md text-dark-on-surface">Desarrollador Full Stack</h3>
+              <p class="font-body text-body-sm text-dark-on-surface-variant">
+                Soluciones personalizadas, componentes custom e integraciones de APIs y sistemas externos.
+              </p>
             </div>
-            <div class="disclaimer">
-              ©
-              <script>
-                document.write(/\d{4}/.exec(Date())[0]);
-              </script>
-              CONSULTORA MARCOS DANIEL FERNÁNDEZ GALLEGUILLOS E.I.R.L. | Creado con <i class="fa-solid fa-heart"></i> por Marcos Fernández
+          </article>
+
+          <article class="h-full bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <span class="font-mono text-mono-sm text-dark-primary">TECNOLOGÍAS</span>
+              <span class="font-mono text-mono-sm text-dark-on-surface-variant">CORE</span>
+            </header>
+            <div class="flex flex-wrap gap-gutter-xs">
+              <span class="px-gutter-sm py-gutter-xs rounded bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface font-mono text-mono-sm">JavaScript</span>
+              <span class="px-gutter-sm py-gutter-xs rounded bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface font-mono text-mono-sm">Vue.js</span>
+              <span class="px-gutter-sm py-gutter-xs rounded bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface font-mono text-mono-sm">Node.js</span>
+              <span class="px-gutter-sm py-gutter-xs rounded bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface font-mono text-mono-sm">GraphQL</span>
+              <span class="px-gutter-sm py-gutter-xs rounded bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface font-mono text-mono-sm">VTEX IO</span>
+              <span class="px-gutter-sm py-gutter-xs rounded bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface font-mono text-mono-sm">WordPress</span>
+              <span class="px-gutter-sm py-gutter-xs rounded bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface font-mono text-mono-sm">PHP</span>
+              <span class="px-gutter-sm py-gutter-xs rounded bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface font-mono text-mono-sm">Laravel</span>
+              <span class="px-gutter-sm py-gutter-xs rounded bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface font-mono text-mono-sm">PostgreSQL</span>
+              <span class="px-gutter-sm py-gutter-xs rounded bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface font-mono text-mono-sm">Android</span>
             </div>
+          </article>
+        </div>
+        <div id="mobile-contact">
+          <div id="contact-channels" class="flex flex-col gap-gutter-sm">
+            <div class="flex flex-col gap-gutter-sm">
+              <h2 class="font-mono text-mono-sm text-dark-on-surface-variant uppercase tracking-wider">Canales directos</h2>
+              <div class="bg-dark-surface-container-low border border-dark-outline-variant rounded-md divide-y divide-dark-outline-variant overflow-hidden">
+                <a href="https://www.linkedin.com/in/ltunix/" target="_blank" rel="noopener noreferrer" class="p-gutter-md flex items-center justify-between gap-gutter-md hover:bg-dark-surface-container transition-colors duration-state-change ease-state-change">
+                  <div class="flex items-center gap-gutter-md">
+                    <span class="material-symbols-outlined text-dark-primary" aria-hidden="true">badge</span>
+                    <div class="flex flex-col">
+                      <span class="font-title text-title-md text-dark-on-surface">LinkedIn</span>
+                      <span class="font-mono text-mono-sm text-dark-on-surface-variant">/in/ltunix</span>
+                    </div>
+                  </div>
+                  <span class="material-symbols-outlined text-dark-on-surface-variant text-title-md" aria-hidden="true">north_east</span>
+                </a>
+
+                <a href="https://github.com/lTunix" target="_blank" rel="noopener noreferrer" class="p-gutter-md flex items-center justify-between gap-gutter-md hover:bg-dark-surface-container transition-colors duration-state-change ease-state-change">
+                  <div class="flex items-center gap-gutter-md">
+                    <span class="material-symbols-outlined text-dark-on-surface" aria-hidden="true">code</span>
+                    <div class="flex flex-col">
+                      <span class="font-title text-title-md text-dark-on-surface">GitHub</span>
+                      <span class="font-mono text-mono-sm text-dark-on-surface-variant">@lTunix</span>
+                    </div>
+                  </div>
+                  <span class="material-symbols-outlined text-dark-on-surface-variant text-title-md" aria-hidden="true">north_east</span>
+                </a>
+
+                <a href="https://wa.me/56938870750" target="_blank" rel="noopener noreferrer" class="p-gutter-md flex items-center justify-between gap-gutter-md hover:bg-dark-surface-container transition-colors duration-state-change ease-state-change">
+                  <div class="flex items-center gap-gutter-md">
+                    <span class="material-symbols-outlined text-dark-primary" aria-hidden="true">chat</span>
+                    <div class="flex flex-col">
+                      <span class="font-title text-title-md text-dark-on-surface">WhatsApp directo</span>
+                      <span class="font-mono text-mono-sm text-dark-on-surface-variant tabular-nums">+56 9 3887 0750</span>
+                    </div>
+                  </div>
+                  <span class="material-symbols-outlined text-dark-on-surface-variant text-title-md" aria-hidden="true">north_east</span>
+                </a>
+              </div>
+            </div>
+
+            <footer class="pt-gutter-xs pb-gutter-md text-center">
+              <p class="font-mono text-mono-sm text-dark-on-surface-variant text-balance">
+                © 2026 Consultora Marcos Daniel Fernández Galleguillos E.I.R.L.
+              </p>
+            </footer>
           </div>
         </div>
-      </div>
-    </div>
-  </body>
-  <script src="script.js"></script>
+      </section>
+
+      <!-- PANEL 2: EXPERIENCIA & EDUCACIÓN -->
+      <section id="panel-experiencia" role="tabpanel" tabindex="0" aria-labelledby="tab-experiencia" class="hidden flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-headline-md text-dark-on-surface">Trayectoria laboral</h2>
+          <span class="font-mono text-mono-sm text-dark-primary tabular-nums">5 ROLES</span>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <article class="bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+            <header class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-mono text-mono-sm text-dark-secondary">CEI NEGOCIOS / MARTECH</span>
+                <span class="font-mono text-mono-sm text-dark-primary">VTEX IO</span>
+              </div>
+              <h3 class="font-title text-title-md text-dark-on-surface">Desarrollador Full Stack VTEX</h3>
+            </header>
+            <p class="font-body text-body-sm text-dark-on-surface-variant text-pretty">
+              Desarrollo de soluciones personalizadas en VTEX IO, componentes custom en Store Theme e integración de tecnologías externas para tiendas e-commerce.
+            </p>
+          </article>
+
+          <article class="bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+            <header class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-mono text-mono-sm text-dark-secondary">CEI NEGOCIOS / MARTECH</span>
+                <span class="font-mono text-mono-sm text-dark-on-surface-variant">REMOTO</span>
+              </div>
+              <h3 class="font-title text-title-md text-dark-on-surface">Desarrollador y Soporte</h3>
+            </header>
+            <p class="font-body text-body-sm text-dark-on-surface-variant text-pretty">
+              Soporte técnico en VTEX, PrestaShop y Prontus; desarrollo de módulos y migraciones usando JavaScript y PHP antes de pasar a Full Stack VTEX.
+            </p>
+          </article>
+
+          <article class="bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+            <header class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-mono text-mono-sm text-dark-secondary">INFLUYEAPP</span>
+                <span class="font-mono text-mono-sm text-dark-on-surface-variant">VUE · LARAVEL</span>
+              </div>
+              <h3 class="font-title text-title-md text-dark-on-surface">Desarrollador</h3>
+            </header>
+            <p class="font-body text-body-sm text-dark-on-surface-variant text-pretty">
+              Algoritmo de radio de reparto por local de comida y programación del sistema de generación de boleta electrónica con Vue.js, Laravel y MySQL.
+            </p>
+          </article>
+
+          <article class="bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+            <header class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-mono text-mono-sm text-dark-secondary">FACTURACION.CL</span>
+                <span class="font-mono text-mono-sm text-dark-on-surface-variant">PHP · POSTGRESQL</span>
+              </div>
+              <h3 class="font-title text-title-md text-dark-on-surface">Desarrollador Web Freelance</h3>
+            </header>
+            <p class="font-body text-body-sm text-dark-on-surface-variant text-pretty">
+              Asignación y resolución autónoma de requerimientos de software en PHP, JavaScript y PostgreSQL.
+            </p>
+          </article>
+
+          <article class="bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+            <header class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-mono text-mono-sm text-dark-secondary">FACTURACION.CL</span>
+                <span class="font-mono text-mono-sm text-dark-on-surface-variant">PHP · POSTGRESQL</span>
+              </div>
+              <h3 class="font-title text-title-md text-dark-on-surface">Desarrollador Web</h3>
+            </header>
+            <p class="font-body text-body-sm text-dark-on-surface-variant text-pretty">
+              Levantamiento y documentación técnica de requerimientos en equipo, desarrollo en PHP, JavaScript y PostgreSQL.
+            </p>
+          </article>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm pt-gutter-xs">
+          <h2 class="font-mono text-mono-sm text-dark-on-surface-variant uppercase tracking-wider">Educación</h2>
+          <article class="bg-dark-surface-container border border-dark-outline-variant rounded-md p-gutter-lg flex items-center gap-gutter-md">
+            <span class="material-symbols-outlined text-dark-primary text-headline-lg" aria-hidden="true">school</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-md text-dark-on-surface">Universidad Tecnológica de Chile — INACAP</h3>
+              <p class="font-body text-body-sm text-dark-on-surface-variant">Informática y Desarrollo de Software</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- PANEL 3: PROYECTOS -->
+      <section id="panel-proyectos" role="tabpanel" tabindex="0" aria-labelledby="tab-proyectos" class="hidden flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-headline-md text-dark-on-surface">Portafolio</h2>
+          <span id="project-count-label" role="status" class="font-mono text-mono-sm text-dark-primary tabular-nums">25 PROYECTOS</span>
+        </div>
+
+        <!-- Filter Chips -->
+        <div class="project-filters flex flex-wrap gap-gutter-sm" role="group" aria-label="Filtrar proyectos por categoría">
+          <button type="button" data-filter="todos" aria-pressed="true" class="project-filter-btn text-mono-sm rounded px-gutter-md py-gutter-sm">
+            Todos (25)
+          </button>
+          <button type="button" data-filter="productos" aria-pressed="false" class="project-filter-btn text-mono-sm rounded px-gutter-md py-gutter-sm">
+            Productos (2)
+          </button>
+          <button type="button" data-filter="vtex" aria-pressed="false" class="project-filter-btn text-mono-sm rounded px-gutter-md py-gutter-sm">
+            VTEX IO (12)
+          </button>
+          <button type="button" data-filter="wordpress" aria-pressed="false" class="project-filter-btn text-mono-sm rounded px-gutter-md py-gutter-sm">
+            WordPress (3)
+          </button>
+          <button type="button" data-filter="android" aria-pressed="false" class="project-filter-btn text-mono-sm rounded px-gutter-md py-gutter-sm">
+            Android (1)
+          </button>
+          <button type="button" data-filter="mini" aria-pressed="false" class="project-filter-btn text-mono-sm rounded px-gutter-md py-gutter-sm">
+            Mini proyectos (7)
+          </button>
+        </div>
+
+        <div id="projects-productos" class="project-group flex flex-col gap-gutter-sm">
+          <h3 class="project-group-title text-headline-md">Productos</h3>
+          <article data-project class="bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+            <header class="flex flex-wrap items-start justify-between gap-gutter-sm">
+              <div>
+                <h3 class="font-title text-title-md text-dark-on-surface">CompraFast</h3>
+                <p class="font-mono text-mono-sm text-dark-primary">WEB · COMPARADOR DE PRECIOS</p>
+              </div>
+              <a href="https://comprafast.cl/" target="_blank" rel="noopener noreferrer" aria-label="Visitar CompraFast" class="text-dark-primary hover:underline inline-flex items-center gap-gutter-xs shrink-0">
+                <span class="font-label text-label-lg">Visitar</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+              </a>
+            </header>
+            <p class="text-body-sm text-dark-on-surface-variant">Plataforma para comparar precios de supermercados y farmacias en Chile y armar una lista de compras.</p>
+          </article>
+          <article data-project class="bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+            <header class="flex flex-wrap items-start justify-between gap-gutter-sm">
+              <div>
+                <h3 class="font-title text-title-md text-dark-on-surface">NPS64</h3>
+                <p class="font-mono text-mono-sm text-dark-primary">PLAYSTATION 4 · NINTENDO 64</p>
+              </div>
+              <a href="https://github.com/lTunix/NPS64" target="_blank" rel="noopener noreferrer" aria-label="Visitar repositorio de NPS64" class="text-dark-primary hover:underline inline-flex items-center gap-gutter-xs shrink-0">
+                <span class="font-label text-label-lg">Visitar</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+              </a>
+            </header>
+            <p class="text-body-sm text-dark-on-surface-variant">Aplicación en desarrollo para jugar títulos de Nintendo 64 en PS4 y contribuir a su preservación.</p>
+          </article>
+        </div>
+
+        <!-- VTEX IO List -->
+        <div id="projects-vtex" class="project-group flex flex-col gap-gutter-sm">
+          <h3 class="project-group-title text-headline-md">VTEX IO</h3>
+          <article data-project class="bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+            <header class="flex flex-wrap items-start justify-between gap-gutter-sm">
+              <div>
+                <h3 class="font-title text-title-md text-dark-on-surface">Tienda Bilder</h3>
+                <p class="font-mono text-mono-sm text-dark-secondary">E-COMMERCE · VTEX IO</p>
+              </div>
+              <a href="http://tiendabilder.com/" target="_blank" rel="noopener noreferrer" aria-label="Visitar Tienda Bilder" class="text-dark-primary hover:underline inline-flex items-center gap-gutter-xs shrink-0">
+                <span class="font-label text-label-lg">Visitar</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+              </a>
+            </header>
+            <p class="text-body-sm text-dark-on-surface-variant">Tienda online de herramientas, materiales de construcción y productos para el hogar.</p>
+          </article>
+
+          <article data-project class="bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+            <header class="flex items-start justify-between gap-gutter-sm">
+              <div>
+                <h3 class="font-title text-title-md text-dark-on-surface">Despensa Contigo — Nestlé</h3>
+                <p class="font-mono text-mono-sm text-dark-secondary">LEGACY → VTEX IO · BEETRACK</p>
+              </div>
+              <a href="https://www.despensacontigo.cl/" target="_blank" rel="noopener noreferrer" aria-label="Visitar Despensa Contigo — Nestlé" class="text-dark-primary hover:underline inline-flex items-center gap-gutter-xs shrink-0">
+                <span class="font-label text-label-lg">Visitar</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+              </a>
+            </header>
+            <p class="font-body text-body-sm text-dark-on-surface-variant">
+              Migración a IO, validación de sesiones para tienda cerrada, Shopper Location por zona, Lightbox autoadministrable e integración con Master Data y Beetrack.
+            </p>
+          </article>
+
+          <article data-project class="bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+            <header class="flex items-start justify-between gap-gutter-sm">
+              <div>
+                <h3 class="font-title text-title-md text-dark-on-surface">Club de Beneficios — Unilever</h3>
+                <p class="font-mono text-mono-sm text-dark-secondary">VTEX IO · CHECKOUT · GTM</p>
+              </div>
+              <a href="https://www.clubdebeneficios.cl/" target="_blank" rel="noopener noreferrer" aria-label="Visitar Club de Beneficios — Unilever" class="text-dark-primary hover:underline inline-flex items-center gap-gutter-xs shrink-0">
+                <span class="font-label text-label-lg">Visitar</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+              </a>
+            </header>
+            <p class="font-body text-body-sm text-dark-on-surface-variant">
+              Migración a IO, descuentos en checkout para clientes Caja Los Andes, métricas custom en Google Tag Manager y componentes PDP.
+            </p>
+          </article>
+
+          <article data-project class="bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+            <header class="flex items-start justify-between gap-gutter-sm">
+              <div>
+                <h3 class="font-title text-title-md text-dark-on-surface">La Herramienta</h3>
+                <p class="font-mono text-mono-sm text-dark-secondary">VTEX IO · ERP INTEGRATION</p>
+              </div>
+              <a href="https://www.laherramienta.cl/" target="_blank" rel="noopener noreferrer" aria-label="Visitar La Herramienta" class="text-dark-primary hover:underline inline-flex items-center gap-gutter-xs shrink-0">
+                <span class="font-label text-label-lg">Visitar</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+              </a>
+            </header>
+            <p class="font-body text-body-sm text-dark-on-surface-variant">
+              Ambiente VTEX desde cero, carga masiva e integración custom entre ERP propio y VTEX IO, más validación de sesiones.
+            </p>
+          </article>
+
+          <article data-project class="bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+            <header class="flex items-start justify-between gap-gutter-sm">
+              <div>
+                <h3 class="font-title text-title-md text-dark-on-surface">ICB Food Service</h3>
+                <p class="font-mono text-mono-sm text-dark-secondary">VTEX IO · CATÁLOGO B2B</p>
+              </div>
+              <a href="https://catalogo.icbfs.cl/" target="_blank" rel="noopener noreferrer" aria-label="Visitar ICB Food Service" class="text-dark-primary hover:underline inline-flex items-center gap-gutter-xs shrink-0">
+                <span class="font-label text-label-lg">Visitar</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+              </a>
+            </header>
+            <p class="font-body text-body-sm text-dark-on-surface-variant">
+              Store Theme en modo catálogo sin checkout, formulario de contacto custom y botón directo de WhatsApp.
+            </p>
+          </article>
+
+          <article data-project class="bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+            <header class="flex items-start justify-between gap-gutter-sm">
+              <div>
+                <h3 class="font-title text-title-md text-dark-on-surface">Cervecería Kunstmann</h3>
+                <p class="font-mono text-mono-sm text-dark-secondary">LEGACY → VTEX IO · STORE THEME</p>
+              </div>
+              <a href="./vtexPortafolio/kunstmann.png" target="_blank" rel="noopener noreferrer" aria-label="Ver captura de Cervecería Kunstmann" class="text-dark-primary hover:underline inline-flex items-center gap-gutter-xs shrink-0">
+                <span class="font-label text-label-lg">Ver captura</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+              </a>
+            </header>
+            <p class="font-body text-body-sm text-dark-on-surface-variant">
+              Participación en la migración de VTEX Legacy a VTEX IO y en el desarrollo del Store Theme, con un lightbox autoadministrable y personalizaciones en la ficha de producto y el formulario de contacto.
+            </p>
+          </article>
+
+          <article data-project class="bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+            <header class="flex items-start justify-between gap-gutter-sm">
+              <div>
+                <h3 class="font-title text-title-md text-dark-on-surface">Igenix</h3>
+                <p class="font-mono text-mono-sm text-dark-secondary">VTEX IO · CONSULTORÍA B2B</p>
+              </div>
+              <a href="https://www.compraigenix.cl/" target="_blank" rel="noopener noreferrer" aria-label="Visitar Igenix" class="text-dark-primary hover:underline inline-flex items-center gap-gutter-xs shrink-0">
+                <span class="font-label text-label-lg">Visitar</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+              </a>
+            </header>
+            <p class="font-body text-body-sm text-dark-on-surface-variant">
+              Consultoría técnica y correcciones en las etiquetas promocionales de las tarjetas de producto y los precios B2B.
+            </p>
+          </article>
+
+          <article data-project class="bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+            <header class="flex items-start justify-between gap-gutter-sm">
+              <div>
+                <h3 class="font-title text-title-md text-dark-on-surface">Bbpro Store</h3>
+                <p class="font-mono text-mono-sm text-dark-secondary">E-COMMERCE · VTEX IO</p>
+              </div>
+              <a href="https://www.bbprostore.cl/" target="_blank" rel="noopener noreferrer" aria-label="Visitar Bbpro Store" class="text-dark-primary hover:underline inline-flex items-center gap-gutter-xs shrink-0">
+                <span class="font-label text-label-lg">Visitar</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+              </a>
+            </header>
+            <p class="font-body text-body-sm text-dark-on-surface-variant">Consultoría técnica y propuesta de soluciones para la tienda en VTEX IO.</p>
+          </article>
+
+          <article data-project class="bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+            <header class="flex items-start justify-between gap-gutter-sm">
+              <div>
+                <h3 class="font-title text-title-md text-dark-on-surface">Ilko Virutex</h3>
+                <p class="font-mono text-mono-sm text-dark-secondary">E-COMMERCE · VTEX IO</p>
+              </div>
+              <a href="https://www.cocinailko.cl/virutexhome" target="_blank" rel="noopener noreferrer" aria-label="Visitar Ilko Virutex" class="text-dark-primary hover:underline inline-flex items-center gap-gutter-xs shrink-0">
+                <span class="font-label text-label-lg">Visitar</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+              </a>
+            </header>
+            <p class="font-body text-body-sm text-dark-on-surface-variant">Consultoría técnica para resolver problemas de la tienda en VTEX IO.</p>
+          </article>
+
+          <article data-project class="bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+            <header class="flex items-start justify-between gap-gutter-sm">
+              <div>
+                <h3 class="font-title text-title-md text-dark-on-surface">ICB a tu casa</h3>
+                <p class="font-mono text-mono-sm text-dark-secondary">E-COMMERCE · VTEX IO</p>
+              </div>
+              <a href="https://www.icbatucasa.cl/" target="_blank" rel="noopener noreferrer" aria-label="Visitar ICB a tu casa" class="text-dark-primary hover:underline inline-flex items-center gap-gutter-xs shrink-0">
+                <span class="font-label text-label-lg">Visitar</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+              </a>
+            </header>
+            <p class="font-body text-body-sm text-dark-on-surface-variant">Consultoría técnica y propuesta de soluciones para la tienda de venta al consumidor.</p>
+          </article>
+
+          <article data-project class="bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+            <header class="flex items-start justify-between gap-gutter-sm">
+              <div>
+                <h3 class="font-title text-title-md text-dark-on-surface">ICB a tu negocio</h3>
+                <p class="font-mono text-mono-sm text-dark-secondary">E-COMMERCE · VTEX IO</p>
+              </div>
+              <a href="https://www.icbatunegocio.cl/" target="_blank" rel="noopener noreferrer" aria-label="Visitar ICB a tu negocio" class="text-dark-primary hover:underline inline-flex items-center gap-gutter-xs shrink-0">
+                <span class="font-label text-label-lg">Visitar</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+              </a>
+            </header>
+            <p class="font-body text-body-sm text-dark-on-surface-variant">Consultoría técnica para la tienda orientada a negocios.</p>
+          </article>
+
+          <article data-project class="bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+            <header class="flex items-start justify-between gap-gutter-sm">
+              <div>
+                <h3 class="font-title text-title-md text-dark-on-surface">Torre B2B</h3>
+                <p class="font-mono text-mono-sm text-dark-secondary">E-COMMERCE · VTEX IO</p>
+              </div>
+              <a href="https://www.torreb2b.cl/" target="_blank" rel="noopener noreferrer" aria-label="Visitar Torre B2B" class="text-dark-primary hover:underline inline-flex items-center gap-gutter-xs shrink-0">
+                <span class="font-label text-label-lg">Visitar</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+              </a>
+            </header>
+            <p class="font-body text-body-sm text-dark-on-surface-variant">Levantamiento de requerimientos e implementación desde cero de una tienda B2B con desarrollos personalizados.</p>
+          </article>
+        </div>
+
+        <div id="projects-wordpress" class="project-group flex flex-col gap-gutter-sm">
+          <h3 class="project-group-title text-headline-md">WordPress</h3>
+          <article data-project class="bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+            <header class="flex flex-wrap items-start justify-between gap-gutter-sm">
+              <div>
+                <h3 class="font-title text-title-md text-dark-on-surface">Admisión Duoc UC</h3>
+                <p class="font-mono text-mono-sm text-dark-primary">WORDPRESS · EDUCACIÓN</p>
+              </div>
+              <a href="https://www.duoc.cl/admision/" target="_blank" rel="noopener noreferrer" aria-label="Visitar Admisión Duoc UC" class="text-dark-primary hover:underline inline-flex items-center gap-gutter-xs shrink-0">
+                <span class="font-label text-label-lg">Visitar</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+              </a>
+            </header>
+            <p class="text-body-sm text-dark-on-surface-variant">Desarrollo WordPress para el portal de admisión de Duoc UC, que reúne la oferta de carreras y la información sobre postulación y financiamiento.</p>
+          </article>
+          <article data-project class="bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+            <header class="flex flex-wrap items-start justify-between gap-gutter-sm">
+              <div>
+                <h3 class="font-title text-title-md text-dark-on-surface">JM Internacional</h3>
+                <p class="font-mono text-mono-sm text-dark-primary">WORDPRESS · CATÁLOGO</p>
+              </div>
+              <a href="https://jminternacional.cl/" target="_blank" rel="noopener noreferrer" aria-label="Visitar JM Internacional" class="text-dark-primary hover:underline inline-flex items-center gap-gutter-xs shrink-0">
+                <span class="font-label text-label-lg">Visitar</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+              </a>
+            </header>
+            <p class="text-body-sm text-dark-on-surface-variant">Sitio corporativo en WordPress con catálogo de etiquetas autoadhesivas y soluciones de trazabilidad industrial.</p>
+          </article>
+          <article data-project class="bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <h3 class="font-title text-title-md text-dark-on-surface">Cross Gen House</h3>
+              <a href="https://crossgenhouse.cl/" target="_blank" rel="noopener noreferrer" aria-label="Visitar Cross Gen House" class="text-dark-primary hover:underline inline-flex items-center gap-gutter-xs shrink-0">
+                <span class="font-label text-label-lg">Visitar</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+              </a>
+            </div>
+            <p class="font-body text-body-sm text-dark-on-surface-variant">Sitio para reservar y organizar eventos en WordPress.</p>
+          </article>
+        </div>
+
+        <!-- Android List -->
+        <div id="projects-android" class="project-group flex flex-col gap-gutter-sm">
+          <h3 class="project-group-title text-headline-md">Android</h3>
+          <article data-project class="bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+            <header class="flex items-start justify-between gap-gutter-sm">
+              <div>
+                <h3 class="font-title text-title-md text-dark-on-surface">PocketPal — Android</h3>
+                <p class="font-mono text-mono-sm text-dark-primary">JAVA · ANDROID SDK · WIDGET</p>
+              </div>
+              <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded bg-dark-surface-variant text-dark-primary">v1.0 APK</span>
+            </header>
+            <p class="font-body text-body-sm text-dark-on-surface-variant">
+              Aplicación nativa estilo Tamagotchi con widget de escritorio para monitorear el estado en tiempo real.
+            </p>
+            <footer class="pt-gutter-sm border-t border-dark-outline-variant flex items-center justify-end">
+              <a href="./PocketPal%20v1.0.apk" target="_blank" rel="noopener noreferrer" aria-label="Descargar APK de PocketPal — Android" class="text-dark-primary hover:underline inline-flex items-center gap-gutter-xs shrink-0">
+                <span class="font-label text-label-lg">Descargar APK</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span>
+              </a>
+            </footer>
+          </article>
+        </div>
+
+        <!-- Mini Proyectos List -->
+        <div id="projects-mini" class="project-group flex flex-col gap-gutter-sm">
+          <h3 class="project-group-title text-headline-md">Mini proyectos</h3>
+          <article data-project class="bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <h3 class="font-title text-title-md text-dark-on-surface">Tienda Mazo Roto</h3>
+              <a href="https://mazoroto.cl/" target="_blank" rel="noopener noreferrer" aria-label="Visitar Tienda Mazo Roto" class="text-dark-primary hover:underline inline-flex items-center gap-gutter-xs shrink-0">
+                <span class="font-label text-label-lg">Visitar</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+              </a>
+            </div>
+            <p class="font-body text-body-sm text-dark-on-surface-variant">Tienda de entretenimiento desarrollada en PrestaShop.</p>
+          </article>
+
+
+          <article data-project class="bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <h3 class="font-title text-title-md text-dark-on-surface">Chatbot IA</h3>
+              <a href="./chatIA/" target="_blank" rel="noopener noreferrer" aria-label="Visitar Chatbot IA" class="text-dark-primary hover:underline inline-flex items-center gap-gutter-xs shrink-0">
+                <span class="font-label text-label-lg">Visitar</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+              </a>
+            </div>
+            <p class="font-body text-body-sm text-dark-on-surface-variant">Chatbot con aprendizaje progresivo en diálogo.</p>
+          </article>
+
+          <article data-project class="bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <h3 class="font-title text-title-md text-dark-on-surface">Dígito Verificador RUT</h3>
+              <a href="./assets/img/digVerificador.png" target="_blank" rel="noopener noreferrer" aria-label="Ver captura de Dígito Verificador RUT" class="text-dark-primary hover:underline inline-flex items-center gap-gutter-xs shrink-0">
+                <span class="font-label text-label-lg">Ver captura</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+              </a>
+            </div>
+            <p class="font-body text-body-sm text-dark-on-surface-variant">Cálculo de dígito verificador y consulta de RUT chileno.</p>
+          </article>
+
+          <article data-project class="bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <h3 class="font-title text-title-md text-dark-on-surface">Juego de la Vida de Conway</h3>
+              <a href="./juegoVida/" target="_blank" rel="noopener noreferrer" aria-label="Visitar Juego de la Vida de Conway" class="text-dark-primary hover:underline inline-flex items-center gap-gutter-xs shrink-0">
+                <span class="font-label text-label-lg">Visitar</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+              </a>
+            </div>
+            <p class="font-body text-body-sm text-dark-on-surface-variant">Autómata celular en JavaScript, HTML y CSS.</p>
+          </article>
+
+          <article data-project class="bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <h3 class="font-title text-title-md text-dark-on-surface">Mascota Virtual</h3>
+              <a href="./assets/img/mascotaVirtual.png" target="_blank" rel="noopener noreferrer" aria-label="Ver captura de Mascota Virtual" class="text-dark-primary hover:underline inline-flex items-center gap-gutter-xs shrink-0">
+                <span class="font-label text-label-lg">Ver captura</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+              </a>
+            </div>
+            <p class="font-body text-body-sm text-dark-on-surface-variant">Minijuego web para cuidar una mascota virtual.</p>
+          </article>
+          <article data-project class="bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+            <header class="flex flex-wrap items-start justify-between gap-gutter-sm">
+              <div>
+                <h3 class="font-title text-title-md text-dark-on-surface">Tu edad en otros planetas</h3>
+                <p class="font-mono text-mono-sm text-dark-primary">WEB</p>
+              </div>
+              <a href="./EdadPlanetas/" target="_blank" rel="noopener noreferrer" aria-label="Visitar Tu edad en otros planetas" class="text-dark-primary hover:underline inline-flex items-center gap-gutter-xs shrink-0">
+                <span class="font-label text-label-lg">Visitar</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+              </a>
+            </header>
+            <p class="text-body-sm text-dark-on-surface-variant">Calcula tu edad en otros planetas del sistema solar.</p>
+          </article>
+          <article data-project class="bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+            <header class="flex flex-wrap items-start justify-between gap-gutter-sm">
+              <div>
+                <h3 class="font-title text-title-md text-dark-on-surface">Umbrella Corp</h3>
+                <p class="font-mono text-mono-sm text-dark-primary">WEB</p>
+              </div>
+              <a href="./UmbrellaCorp/" target="_blank" rel="noopener noreferrer" aria-label="Visitar Umbrella Corp" class="text-dark-primary hover:underline inline-flex items-center gap-gutter-xs shrink-0">
+                <span class="font-label text-label-lg">Visitar</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+              </a>
+            </header>
+            <p class="text-body-sm text-dark-on-surface-variant">Experimento visual inspirado en Umbrella y Hunter × Hunter.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- PANEL 4: STACK & LOGROS -->
+      <section id="panel-stack" role="tabpanel" tabindex="0" aria-labelledby="tab-stack" class="hidden flex flex-col gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-sm">
+          <h2 class="font-headline text-headline-md text-dark-on-surface">Stack tecnológico</h2>
+
+          <article class="bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+            <h3 class="font-mono text-mono-sm text-dark-secondary uppercase">E-Commerce &amp; CMS</h3>
+            <div class="flex flex-wrap gap-gutter-xs">
+              <span class="px-gutter-sm py-gutter-xs rounded bg-dark-surface-variant border border-dark-outline-variant text-dark-primary font-mono text-mono-sm">VTEX IO</span>
+              <span class="px-gutter-sm py-gutter-xs rounded bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface font-mono text-mono-sm">PrestaShop</span>
+              <span class="px-gutter-sm py-gutter-xs rounded bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface font-mono text-mono-sm">WordPress</span>
+              <span class="px-gutter-sm py-gutter-xs rounded bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface font-mono text-mono-sm">Prontus</span>
+              <span class="px-gutter-sm py-gutter-xs rounded bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface font-mono text-mono-sm">Shopify Liquid</span>
+            </div>
+          </article>
+
+          <article class="bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+            <h3 class="font-mono text-mono-sm text-dark-primary uppercase">Frontend &amp; Móvil</h3>
+            <div class="flex flex-wrap gap-gutter-xs">
+              <span class="px-gutter-sm py-gutter-xs rounded bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface font-mono text-mono-sm">JavaScript</span>
+              <span class="px-gutter-sm py-gutter-xs rounded bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface font-mono text-mono-sm">Vue.js</span>
+              <span class="px-gutter-sm py-gutter-xs rounded bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface font-mono text-mono-sm">HTML5</span>
+              <span class="px-gutter-sm py-gutter-xs rounded bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface font-mono text-mono-sm">CSS3</span>
+              <span class="px-gutter-sm py-gutter-xs rounded bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface font-mono text-mono-sm">Android</span>
+              <span class="px-gutter-sm py-gutter-xs rounded bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface font-mono text-mono-sm">Java</span>
+            </div>
+          </article>
+
+          <article class="bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+            <h3 class="font-mono text-mono-sm text-dark-on-surface-variant uppercase">Backend, APIs &amp; Datos</h3>
+            <div class="flex flex-wrap gap-gutter-xs">
+              <span class="px-gutter-sm py-gutter-xs rounded bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface font-mono text-mono-sm">Node.js</span>
+              <span class="px-gutter-sm py-gutter-xs rounded bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface font-mono text-mono-sm">GraphQL</span>
+              <span class="px-gutter-sm py-gutter-xs rounded bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface font-mono text-mono-sm">PHP</span>
+              <span class="px-gutter-sm py-gutter-xs rounded bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface font-mono text-mono-sm">Laravel</span>
+              <span class="px-gutter-sm py-gutter-xs rounded bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface font-mono text-mono-sm">PostgreSQL</span>
+              <span class="px-gutter-sm py-gutter-xs rounded bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface font-mono text-mono-sm">MySQL</span>
+            </div>
+          </article>
+
+          <article class="bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+            <h3 class="font-mono text-mono-sm text-dark-on-surface-variant uppercase">Desarrollo nativo y herramientas</h3>
+            <div class="flex flex-wrap gap-gutter-xs">
+              <span class="px-gutter-sm py-gutter-xs rounded bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface font-mono text-mono-sm">C</span>
+              <span class="px-gutter-sm py-gutter-xs rounded bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface font-mono text-mono-sm">Vulkan</span>
+              <span class="px-gutter-sm py-gutter-xs rounded bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface font-mono text-mono-sm">Git / GitLab / GitHub</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between">
+            <h2 class="font-headline text-headline-md text-dark-on-surface">Logros y certificaciones</h2>
+            <span class="font-mono text-mono-sm text-dark-secondary tabular-nums">12</span>
+          </div>
+
+          <div class="bg-dark-surface-container-low border border-dark-outline-variant rounded-md divide-y divide-dark-outline-variant overflow-hidden">
+            <a href="./assets/documents/Arquitectura%20VTEX%20IO%20Marcos%20Fernandez.png" target="_blank" rel="noopener noreferrer" class="p-gutter-md flex items-center justify-between gap-gutter-sm hover:bg-dark-surface-container transition-colors duration-state-change ease-state-change">
+              <span class="font-body text-body-md text-dark-on-surface">Arquitectura en VTEX IO</span>
+              <span class="material-symbols-outlined text-dark-primary text-title-md" aria-hidden="true">workspace_premium</span>
+            </a>
+            <a href="./assets/documents/Microservicios%20en%20VTEX%20IO.jpg" target="_blank" rel="noopener noreferrer" class="p-gutter-md flex items-center justify-between gap-gutter-sm hover:bg-dark-surface-container transition-colors duration-state-change ease-state-change">
+              <span class="font-body text-body-md text-dark-on-surface">Microservicios VTEX IO</span>
+              <span class="material-symbols-outlined text-dark-primary text-title-md" aria-hidden="true">workspace_premium</span>
+            </a>
+            <a href="./assets/documents/Contextos%20VTEX%20IO.png" target="_blank" rel="noopener noreferrer" class="p-gutter-md flex items-center justify-between gap-gutter-sm hover:bg-dark-surface-container transition-colors duration-state-change ease-state-change">
+              <span class="font-body text-body-md text-dark-on-surface">Contextos VTEX IO</span>
+              <span class="material-symbols-outlined text-dark-primary text-title-md" aria-hidden="true">workspace_premium</span>
+            </a>
+            <a href="./assets/documents/shopify-development-fundamentals-verified-skill-bad%20(1).png" target="_blank" rel="noopener noreferrer" class="p-gutter-md flex items-center justify-between gap-gutter-sm hover:bg-dark-surface-container transition-colors duration-state-change ease-state-change">
+              <span class="font-body text-body-md text-dark-on-surface">Shopify Development Fundamentals</span>
+              <span class="material-symbols-outlined text-dark-primary text-title-md" aria-hidden="true">workspace_premium</span>
+            </a>
+            <a href="./assets/documents/liquid-storefronts-for-theme-developers-verified-sk%20(1).png" target="_blank" rel="noopener noreferrer" class="p-gutter-md flex items-center justify-between gap-gutter-sm hover:bg-dark-surface-container transition-colors duration-state-change ease-state-change">
+              <span class="font-body text-body-md text-dark-on-surface">Liquid Storefronts for Theme Developers</span>
+              <span class="material-symbols-outlined text-dark-primary text-title-md" aria-hidden="true">workspace_premium</span>
+            </a>
+            <a href="./assets/documents/Marcos%20DanielFern%C3%A1ndez%20Galleg-Ciberseguridad%20E-certificate.pdf" target="_blank" rel="noopener noreferrer" class="p-gutter-md flex items-center justify-between gap-gutter-sm hover:bg-dark-surface-container transition-colors duration-state-change ease-state-change">
+              <span class="font-body text-body-md text-dark-on-surface">Cybersecurity Essentials</span>
+              <span class="material-symbols-outlined text-dark-on-surface-variant text-title-md" aria-hidden="true">north_east</span>
+            </a>
+            <a href="./assets/documents/Marcos%20DanielFern%C3%A1ndez%20Galleg-Linux%20-%20CEDEM%20O2-certificate.pdf" target="_blank" rel="noopener noreferrer" class="p-gutter-md flex items-center justify-between gap-gutter-sm hover:bg-dark-surface-container transition-colors duration-state-change ease-state-change">
+              <span class="font-body text-body-md text-dark-on-surface">Linux</span>
+              <span class="material-symbols-outlined text-dark-on-surface-variant text-title-md" aria-hidden="true">north_east</span>
+            </a>
+            <a href="./assets/documents/Big%20Data.pdf" target="_blank" rel="noopener noreferrer" class="p-gutter-md flex items-center justify-between gap-gutter-sm hover:bg-dark-surface-container transition-colors duration-state-change ease-state-change">
+              <span class="font-body text-body-md text-dark-on-surface">Big Data</span>
+              <span class="material-symbols-outlined text-dark-on-surface-variant text-title-md" aria-hidden="true">north_east</span>
+            </a>
+            <a href="./assets/documents/Certificado%20Introducci%C3%B3n%20Python.pdf" target="_blank" rel="noopener noreferrer" class="p-gutter-md flex items-center justify-between gap-gutter-sm hover:bg-dark-surface-container transition-colors duration-state-change ease-state-change">
+              <span class="font-body text-body-md text-dark-on-surface">Introducción a Python</span>
+              <span class="material-symbols-outlined text-dark-on-surface-variant text-title-md" aria-hidden="true">north_east</span>
+            </a>
+            <a href="./assets/documents/Marcos%20DanielFern%C3%A1ndez%20Galleg-Introducci%C3%B3n%20a%20l-certificate.pdf" target="_blank" rel="noopener noreferrer" class="p-gutter-md flex items-center justify-between gap-gutter-sm hover:bg-dark-surface-container transition-colors duration-state-change ease-state-change">
+              <span class="font-body text-body-md text-dark-on-surface">Introducción a la ciberseguridad</span>
+              <span class="material-symbols-outlined text-dark-on-surface-variant text-title-md" aria-hidden="true">north_east</span>
+            </a>
+            <a href="./assets/documents/Marcos%20DanielFern%C3%A1ndez%20Galleg-SCENT-IT1-ABRUN--certificate.pdf" target="_blank" rel="noopener noreferrer" class="p-gutter-md flex items-center justify-between gap-gutter-sm hover:bg-dark-surface-container transition-colors duration-state-change ease-state-change">
+              <span class="font-body text-body-md text-dark-on-surface">IT Essentials</span>
+              <span class="material-symbols-outlined text-dark-on-surface-variant text-title-md" aria-hidden="true">north_east</span>
+            </a>
+            <a href="./assets/documents/Marcos%20DanielFern%C3%A1ndez%20Galleg-Emprendimiento%20--certificate.pdf" target="_blank" rel="noopener noreferrer" class="p-gutter-md flex items-center justify-between gap-gutter-sm hover:bg-dark-surface-container transition-colors duration-state-change ease-state-change">
+              <span class="font-body text-body-md text-dark-on-surface">Emprendimiento</span>
+              <span class="material-symbols-outlined text-dark-on-surface-variant text-title-md" aria-hidden="true">north_east</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <script src="assets/portfolio.js" defer></script>
+</body>
 </html>
